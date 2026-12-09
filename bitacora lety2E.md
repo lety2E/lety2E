@@ -5,6 +5,9 @@
 
 ---
 
+## 8-dic-2026 · Apuntes de Psicología, versión completa
+- Las 4 páginas de `apuntes/psicologia/` ahora son temario por unidades y subtemas con desarrollo, ejemplos y fuentes (sustituyen a «Conceptos», mismas URL). Se generan con `Psicologia/Recursos Psicologia/Scripts/generar temario lleno.py`.
+
 ## 2026-11-17 — Math 1 Pendiente y ordenada igual que Math 2, y el video en Math 3
 
 - **Math 1, Pendiente y ordenada**: lo mismo que Math 2 — video al inicio, gráficas de escalera (Ejemplo y 9 resueltos), paso de dividir entre el coeficiente y línea m · b en los resueltos, recta a graficar resaltada, comprobación dentro de su tarjeta y «Comprueba tu gráfica» después de los resueltos.
